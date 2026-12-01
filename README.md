@@ -12,4 +12,4 @@ Este proyecto es un analizador de texto realizado con herramientas de Python par
 
 1. Ejecuta el archivo principal:
    ```bash
-   python main.py
+   main.py
